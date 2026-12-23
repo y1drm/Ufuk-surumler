@@ -1,2 +1,2 @@
-beta-v1.2
+beta-v1.3
 https://github.com/y1drm/Ufuk-surumler/releases/latest
